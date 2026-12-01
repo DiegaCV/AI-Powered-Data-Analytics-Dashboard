@@ -32,8 +32,6 @@ An interactive control-tower dashboard that tracks hourly revenue (GMV) against 
 
 To run it locally instead, download `index.html` and open it in any browser. No installation is needed.
 
-> Revenue is shown in euros (converted from the original currency at a fixed 1 EUR = 20,140 IDR). All brand and channel names are masked (Brand A–F, Channel A and B). The figures are real extracts from a live campaign, kept for realism. No client, company or platform identifiers remain in the data or code.
-
 ## The business question
 
 During a peak sales day, account owners have a few hours to correct course. Reporting was manual and arrived too late. The question this tool answers each hour:
